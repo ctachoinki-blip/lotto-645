@@ -1,5 +1,5 @@
 /* 로또 6/45 올인원 · 오프라인 캐시 서비스 워커 */
-var CACHE = 'lotto645-v2';
+var CACHE = 'lotto645-v3';
 var ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (event) {
